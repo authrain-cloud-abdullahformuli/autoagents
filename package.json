@@ -1,0 +1,29 @@
+{
+  "name": "autoagents",
+  "version": "0.4.0",
+  "description": "A production-grade multi-agent framework in Rust",
+  "main": "crates/autoagents/src/lib.rs",
+  "private": false,
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/authrain-cloud-abdullahformuli/autoagents.git"
+  },
+  "keywords": [
+    "rust",
+    "ai-agents",
+    "multi-agent",
+    "llm",
+    "react-agent",
+    "wasm",
+    "framework"
+  ],
+  "author": "Abdullah Formuli <authrainmedia@gmail.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/authrain-cloud-abdullahformuli/autoagents/issues"
+  },
+  "homepage": "https://github.com/authrain-cloud-abdullahformuli/autoagents#readme"
+}

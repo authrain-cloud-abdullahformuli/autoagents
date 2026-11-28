@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use AutoAgents, please cite it as below."
+authors:
+  - family-names: Formuli
+    given-names: Abdullah
+    email: authrainmedia@gmail.com
+title: "AutoAgents: A Production-Grade Multi-Agent Framework in Rust"
+version: 0.4.0
+date-released: 2026-11-27
+url: "https://github.com/authrain-cloud-abdullahformuli/autoagents"
+repository-code: "https://github.com/authrain-cloud-abdullahformuli/autoagents"
+license: MIT
